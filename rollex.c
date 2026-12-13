@@ -1,9 +1,9 @@
 #include <stdio.h>
 
-    #define rollex 2000;
-    #define extraegg 500;
-    #define packageing 200;
-    #define discount 1000; 
+    #define rollex 2000
+    #define extraegg 500
+    #define packageing 200
+    #define discount 1000
 
 
     int main (void) {
@@ -28,11 +28,18 @@ if (scanf("%d", &Extraegg) != 1 || Extraegg < 0){
 
 
 printf (" Do you want Packaging ?  (y/n):" );
-scanf ("%c", &Packaging) ;
+scanf (" %c", &Packaging) ;
 
 Totalcost =  Rollex * rollex + Extraegg * extraegg ;
 
 if (Packaging == 'y' || Packaging == 'Y') {
-    Totalcost = Totalcost + packageing; 
+    Totalcost +=  packageing; 
 }
-    }  
+printf ("\n ----receipt----\n"); 
+printf ("Rollex (%d x %d ) : %d \n " , Rollex, rollex, Rollex * rollex ); 
+printf ("Extraegg (%d x %d ) : %d \n " , Extraegg, extraegg, Extraegg * extraegg );
+printf ("packaging : %d \n ",
+    (Packaging == 'y' || Packaging == 'Y') ? packageing : 0);
+    printf("TOTAL: %dugx \n", Totalcost);
+    return 0;
+}  
