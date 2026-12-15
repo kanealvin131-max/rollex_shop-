@@ -4,7 +4,7 @@
     #define extraegg 500
     #define packageing 200
     #define discount 1000
-
+    #define discountlimit 5000 
 
     int main (void) {
 int Rollex , Extraegg ;
@@ -32,8 +32,16 @@ scanf (" %c", &Packaging) ;
 
 Totalcost =  Rollex * rollex + Extraegg * extraegg ;
 
-if (Packaging == 'y' || Packaging == 'Y') {
-    Totalcost +=  packageing; 
+ if (Packaging == 'y' || Packaging == 'Y') { 
+    Totalcost +=  packageing ; 
+
+    if (Totalcost >= discountlimit){
+        printf ("DISCOUNT APPLIED %dUGX  \n", discount);
+        Totalcost -= discount ; 
+
+    }
+
+    
 }
 printf ("\n ----receipt----\n"); 
 printf ("Rollex (%d x %d ) : %d \n " , Rollex, rollex, Rollex * rollex ); 
