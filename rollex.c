@@ -6,8 +6,10 @@
     #define discount 1000
     #define discountlimit 5000 
 
+
     int main (void) {
-int Rollex , Extraegg ;
+
+        int Rollex , Extraegg ;
 char Packaging ;
 int Totalcost ; 
 
